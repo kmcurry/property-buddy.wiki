@@ -6,6 +6,11 @@ _To find out what URLs are used by this service see the [/sources](https://githu
 
 ## Virginia
 
+### Arlington County
+[Data](https://data.arlingtonva.us/) (Junar)
+
+[GIS](http://gisdata-arlgis.opendata.arcgis.com/) (ESRI)
+
 ### Chesapeake
 Data
 
