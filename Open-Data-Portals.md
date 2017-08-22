@@ -5,7 +5,7 @@
 ## Virginia
 
 ### Chesapeake
-[Data](http://www.cityofchesapeake.net/government/City-Departments/Departments/Information-Technology-Department/open-data-portal.htm) (HTML)
+Data
 
 [GIS](https://public-chesva.opendata.arcgis.com/) (ESRI)
 
