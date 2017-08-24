@@ -40,6 +40,11 @@ Data
 
 [GIS](https://data-orf.opendata.arcgis.com/) (ESRI)
 
+### Richmond
+[Data](https://data.richmondgov.com/)
+
+GIS
+
 ### Virginia Beach
 [Data](https://data.vbgov.com) (Socrata)
 
