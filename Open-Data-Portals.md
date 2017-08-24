@@ -1,5 +1,7 @@
 # Home URLs for Open Data Portals
 
+See Issue [#19](https://github.com/kmcurry/property-buddy/issues/19) about automating this.
+
 **_Always use HTTPS urls unless not available_**
 
 _To find out what URLs are used by this service see the [/sources](https://github.com/kmcurry/property-buddy/tree/master/sources) directory_
