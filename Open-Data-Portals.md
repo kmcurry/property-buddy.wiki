@@ -6,6 +6,13 @@ See Issue [#19](https://github.com/kmcurry/property-buddy/issues/19) about autom
 
 _To find out what URLs are used by this service see the [/sources](https://github.com/kmcurry/property-buddy/tree/master/sources) directory_
 
+## Maryland
+
+### Montgomery County
+[Data](https://data.montgomerycountymd.gov/)
+
+GIS
+
 ## North Carolina
 
 ### Raleigh
