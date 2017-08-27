@@ -16,21 +16,21 @@ GIS
 ## North Carolina
 
 ### Raleigh
-[Data](https://data.raleighnc.gov)
+[Data](https://data.raleighnc.gov) (Socrata)
 
-[GIS](http://data-ral.opendata.arcgis.com/)
+[GIS](http://data-ral.opendata.arcgis.com/) (Esri)
 
 ## Virginia
 
 ### Arlington County
 [Data](https://data.arlingtonva.us/) (Junar)
 
-[GIS](http://gisdata-arlgis.opendata.arcgis.com/) (ESRI)
+[GIS](http://gisdata-arlgis.opendata.arcgis.com/) (Esri)
 
 ### Chesapeake
 Data
 
-[GIS](https://public-chesva.opendata.arcgis.com/) (ESRI)
+[GIS](https://public-chesva.opendata.arcgis.com/) (Esri)
 
 ### Fairfax County
 Data
@@ -40,20 +40,20 @@ Data
 ### Falls Church
 Data
 
-[GIS](https://maps-fallschurch.opendata.arcgis.com/) (ESRI)
+[GIS](https://maps-fallschurch.opendata.arcgis.com/) (Esri)
 
 ### Norfolk
 [Data](https://data.norfolk.gov) (Socrata)
 
-[GIS](https://data-orf.opendata.arcgis.com/) (ESRI)
+[GIS](https://data-orf.opendata.arcgis.com/) (Esri)
 
 ### Richmond
-[Data](https://data.richmondgov.com/)
+[Data](https://data.richmondgov.com/) (Socrata)
 
 GIS
 
 ### Virginia Beach
 [Data](https://data.vbgov.com) (Socrata)
 
-[GIS](https://gis-vbgov.opendata.arcgis.com) (ESRI)
+[GIS](https://gis-vbgov.opendata.arcgis.com) (Esri)
 
