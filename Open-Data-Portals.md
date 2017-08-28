@@ -42,6 +42,9 @@ Data
 
 [GIS](https://maps-fallschurch.opendata.arcgis.com/) (Esri)
 
+### Hampton
+[Data](https://data.hampton.gov) (Socrata)
+
 ### Norfolk
 [Data](https://data.norfolk.gov) (Socrata)
 
