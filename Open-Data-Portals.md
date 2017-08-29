@@ -27,6 +27,11 @@ GIS
 
 [GIS](http://gisdata-arlgis.opendata.arcgis.com/) (Esri)
 
+### Charlottesville
+[Data](http://opendata.charlottesville.org/)
+
+GIS
+
 ### Chesapeake
 Data
 
